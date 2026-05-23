@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Problem Domain Research | ShambaHub</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">ShambaHub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="part2.html" class="active">Research</a></li>
+        <li><a href="part3.html">Design</a></li>
+        <li><a href="prototype.html">Prototype</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+     
+      <h1>Problem Domain Research</h1>
+      <p>Contextual investigation of the agricultural marketplace problem in Kenya and East Africa</p>
+    </div>
+  </div>
+
+  <!-- Table of Contents -->
+  <section class="section">
+    <div class="container">
+      <div class="toc-card">
+        <h3>Contents</h3>
+        <ol class="toc-list">
+          <li><a href="#overview">System Overview</a></li>
+          <li><a href="#users">User Analysis & Personas</a></li>
+          <li><a href="#tasks">Task Analysis</a></li>
+          <li><a href="#environment">Task Environment</a></li>
+          <li><a href="#existing">Existing Systems Analysis</a></li>
+          <li><a href="#usability">Usability Criteria</a></li>
+          <li><a href="#references">References</a></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. System Overview -->
+  <section class="section section-alt" id="overview">
+    <div class="container">
+      <div class="section-header">
+        <h2>1. System Overview</h2>
+        <p class="section-subtitle">What ShambaHub does and why it is needed</p>
+      </div>
+      <div class="content-block">
+        <p>
+          ShambaHub is a dual-sided digital marketplace platform designed to directly connect farmers in Kenya and East
+          Africa with buyers — both individual consumers and wholesale purchasers. The platform allows farmers to list
+          their harvests (crops, vegetables, fruits, grains) and livestock for sale, while buyers can browse listings,
+          place orders, make payments, and schedule physical farm visits to inspect and collect produce.
+        </p>
+        <p>
+          The need for ShambaHub arises from a persistent structural problem in Kenyan agriculture: smallholder farmers,
+          who produce the majority of the country's food, are systematically disadvantaged by a fragmented supply chain
+          dominated by exploitative middlemen (brokers). According to research by <em>Nation Africa (2024)</em>, Kenya
+          loses approximately 40% of its agricultural output — worth over $500 million annually — to post-harvest losses,
+          largely driven by farmers' inability to access markets quickly and at fair prices.
+        </p>
+        <p>
+          Existing platforms like Jumia and Twiga Foods address parts of this problem but are either not agriculture-specific
+          or operate as B2B intermediaries rather than direct farmer-to-buyer channels. ShambaHub fills this gap by
+          providing a transparent, accessible, and farmer-empowering marketplace.
+        </p>
+        <div class="highlight-box">
+          <h4>Core Value Proposition</h4>
+          <ul>
+            <li>Farmers earn more by selling directly — no broker commissions</li>
+            <li>Buyers get fresher produce at fairer prices</li>
+            <li>Farm visit feature builds trust and transparency</li>
+            <li>Reduces post-harvest losses through faster market access</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. User Analysis & Personas -->
+  <section class="section" id="users">
+    <div class="container">
+      <div class="section-header">
+        <h2>2. User Analysis & Personas</h2>
+        <p class="section-subtitle">Who uses ShambaHub and what they need</p>
+      </div>
+
+      <h3 class="subsection-title">User Groups</h3>
+      <div class="user-groups-grid">
+        <div class="user-group-card">
+          <h4>🧑‍🌾 Smallholder Farmers</h4>
+          <ul>
+            <li>Own 0.5–5 acres of land</li>
+            <li>Grow crops (maize, tomatoes, kale, beans) or keep livestock</li>
+            <li>Limited digital literacy; primarily use feature phones or basic smartphones</li>
+            <li>Located in rural areas (Rift Valley, Central, Western Kenya)</li>
+            <li>Sell through brokers due to lack of market access</li>
+            <li>Primary language: Swahili or local dialects</li>
+          </ul>
+        </div>
+        <div class="user-group-card">
+          <h4>🏭 Large-Scale Farmers</h4>
+          <ul>
+            <li>Own 10+ acres; produce in bulk</li>
+            <li>More digitally literate; use smartphones and computers</li>
+            <li>Need to manage multiple listings and bulk orders</li>
+            <li>Interested in wholesale buyers and export opportunities</li>
+          </ul>
+        </div>
+        <div class="user-group-card">
+          <h4>🛒 Individual Buyers</h4>
+          <ul>
+            <li>Urban middle-class consumers in Nairobi, Mombasa, Kisumu</li>
+            <li>Concerned about food safety and freshness</li>
+            <li>Comfortable with smartphones and online shopping</li>
+            <li>Interested in farm-to-table produce</li>
+            <li>May want to visit farms for assurance</li>
+          </ul>
+        </div>
+        <div class="user-group-card">
+          <h4>🏪 Wholesale Buyers</h4>
+          <ul>
+            <li>Supermarkets, restaurants, hotels, food processors</li>
+            <li>Need large, consistent volumes</li>
+            <li>Require quality guarantees and delivery scheduling</li>
+            <li>Prefer direct supplier relationships</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="subsection-title" style="margin-top:3rem;">Personas</h3>
+      <div class="personas-grid">
+        <div class="persona-card">
+          <div class="persona-avatar farmer-avatar">MW</div>
+          <div class="persona-info">
+            <h4>Mary Wanjiku, 42</h4>
+            <p class="persona-role">Smallholder Farmer – Nakuru</p>
+            <p><strong>Background:</strong> Mary grows maize and tomatoes on 2 acres in Nakuru. She currently sells through a local broker who pays her 30% below market price. She owns a basic Android smartphone and uses WhatsApp.</p>
+            <p><strong>Goals:</strong> Sell produce at fair prices, find reliable buyers, reduce waste from unsold stock.</p>
+            <p><strong>Frustrations:</strong> Brokers underpay her; she has no way to know the real market price; produce rots when she can't find buyers fast enough.</p>
+            <p><strong>Tech comfort:</strong> Low-medium. Can use WhatsApp and basic apps.</p>
+          </div>
+        </div>
+        <div class="persona-card">
+          <div class="persona-avatar buyer-avatar">JO</div>
+          <div class="persona-info">
+            <h4>James Otieno, 34</h4>
+            <p class="persona-role">Wholesale Buyer – Nairobi</p>
+            <p><strong>Background:</strong> James manages procurement for a mid-sized restaurant chain in Nairobi. He currently buys from Wakulima Market but faces inconsistent quality and pricing.</p>
+            <p><strong>Goals:</strong> Find reliable, consistent suppliers; negotiate bulk prices; ensure produce quality before purchase.</p>
+            <p><strong>Frustrations:</strong> Inconsistent quality from market vendors; no direct relationship with farmers; difficulty verifying freshness.</p>
+            <p><strong>Tech comfort:</strong> High. Uses laptop and smartphone daily.</p>
+          </div>
+        </div>
+        <div class="persona-card">
+          <div class="persona-avatar buyer-avatar">AK</div>
+          <div class="persona-info">
+            <h4>Amina Kamau, 28</h4>
+            <p class="persona-role">Individual Buyer – Nairobi</p>
+            <p><strong>Background:</strong> Amina is a young professional in Westlands, Nairobi. She is health-conscious and prefers organic, fresh produce. She shops online regularly.</p>
+            <p><strong>Goals:</strong> Buy fresh, organic produce directly from farms; know where her food comes from; possibly visit a farm.</p>
+            <p><strong>Frustrations:</strong> Supermarket produce is often old; no transparency about farming practices; limited organic options.</p>
+            <p><strong>Tech comfort:</strong> Very high. Early adopter of apps.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Task Analysis -->
+  <section class="section section-alt" id="tasks">
+    <div class="container">
+      <div class="section-header">
+        <h2>3. Task Analysis</h2>
+        <p class="section-subtitle">What users need to do on ShambaHub</p>
+      </div>
+
+      <h3 class="subsection-title">Key Tasks by User Type</h3>
+      <div class="task-table-wrapper">
+        <table class="task-table">
+          <thead>
+            <tr>
+              <th>Task</th>
+              <th>Farmer</th>
+              <th>Individual Buyer</th>
+              <th>Wholesale Buyer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Register / Create profile</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td>List produce / livestock for sale</td><td>✓</td><td>–</td><td>–</td></tr>
+            <tr><td>Browse product listings</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Search and filter products</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>View farmer profile & farm details</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Place an order</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Make payment (M-Pesa / card)</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Schedule a farm visit</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Manage orders (accept/reject)</td><td>✓</td><td>–</td><td>–</td></tr>
+            <tr><td>Track order status</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Leave feedback / review</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Receive recommendations</td><td>–</td><td>✓</td><td>✓</td></tr>
+            <tr><td>Chat / message counterpart</td><td>✓</td><td>✓</td><td>✓</td></tr>
+            <tr><td>View price trends / analytics</td><td>✓</td><td>–</td><td>✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="subsection-title" style="margin-top:3rem;">Structured Task Analysis – Placing an Order (Buyer)</h3>
+      <div class="task-flow">
+        <div class="task-step">
+          <span class="step-num">1</span>
+          <div>
+            <strong>Search for product</strong>
+            <p>Enter product name or browse category (crops, livestock, dairy)</p>
+          </div>
+        </div>
+        <div class="task-step">
+          <span class="step-num">2</span>
+          <div>
+            <strong>Filter results</strong>
+            <p>Filter by location, price range, quantity available, farm rating</p>
+          </div>
+        </div>
+        <div class="task-step">
+          <span class="step-num">3</span>
+          <div>
+            <strong>View listing</strong>
+            <p>Read product description, view photos, check farmer profile and reviews</p>
+          </div>
+        </div>
+        <div class="task-step">
+          <span class="step-num">4</span>
+          <div>
+            <strong>Select quantity & delivery option</strong>
+            <p>Choose quantity, select delivery or farm pickup, choose date</p>
+          </div>
+        </div>
+        <div class="task-step">
+          <span class="step-num">5</span>
+          <div>
+            <strong>Checkout & pay</strong>
+            <p>Review order summary, pay via M-Pesa or card</p>
+          </div>
+        </div>
+        <div class="task-step">
+          <span class="step-num">6</span>
+          <div>
+            <strong>Track order</strong>
+            <p>Receive confirmation, track status, get notified on dispatch</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Task Environment -->
+  <section class="section" id="environment">
+    <div class="container">
+      <div class="section-header">
+        <h2>4. Task Environment</h2>
+        <p class="section-subtitle">The context in which users interact with ShambaHub</p>
+      </div>
+      <div class="env-grid">
+        <div class="env-card">
+          <h4>📱 Physical Environment</h4>
+          <p>Farmers often use the platform outdoors — in fields or at home — on basic Android smartphones with limited screen size. Buyers typically use it indoors on smartphones or laptops. Connectivity may be intermittent in rural areas (2G/3G).</p>
+        </div>
+        <div class="env-card">
+          <h4>🌐 Technical Environment</h4>
+          <p>The platform must work on both mobile and desktop browsers. It must be lightweight enough for low-bandwidth connections. M-Pesa integration is essential as it is the dominant payment method in Kenya.</p>
+        </div>
+        <div class="env-card">
+          <h4>🏘️ Social Environment</h4>
+          <p>Trust is a critical factor in Kenyan agricultural commerce. Buyers need assurance of quality; farmers need assurance of payment. The farm visit feature directly addresses this social trust gap.</p>
+        </div>
+        <div class="env-card">
+          <h4>📊 Organizational Context</h4>
+          <p>ShambaHub operates within Kenya's agricultural ecosystem, which includes the Ministry of Agriculture, farmer cooperatives (SACCOs), and mobile money infrastructure (Safaricom M-Pesa). The platform must complement, not compete with, these structures.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Existing Systems Analysis -->
+  <section class="section section-alt" id="existing">
+    <div class="container">
+      <div class="section-header">
+        <h2>5. Existing Systems Analysis</h2>
+        <p class="section-subtitle">What exists today, and where the gaps are</p>
+      </div>
+      <div class="systems-grid">
+        <div class="system-card">
+          <h4>Jumia Kenya</h4>
+          <p class="system-type">General E-commerce Marketplace</p>
+          <div class="system-pros">
+            <strong>Advantages</strong>
+            <ul>
+              <li>Large user base and brand recognition</li>
+              <li>Established payment and delivery infrastructure</li>
+              <li>Mobile-friendly interface</li>
+            </ul>
+          </div>
+          <div class="system-cons">
+            <strong>Deficiencies</strong>
+            <ul>
+              <li>Not agriculture-specific; poor discoverability for farm produce</li>
+              <li>High seller fees reduce farmer margins</li>
+              <li>No farm visit or direct farmer-buyer communication feature</li>
+              <li>History of financial mismanagement and quarterly losses</li>
+            </ul>
+          </div>
+        </div>
+        <div class="system-card">
+          <h4>Twiga Foods</h4>
+          <p class="system-type">B2B Agricultural Supply Chain</p>
+          <div class="system-pros">
+            <strong>Advantages</strong>
+            <ul>
+              <li>Connects farmers to vendors with fair, transparent pricing</li>
+              <li>Pays farmers within 24 hours</li>
+              <li>Reduces post-harvest losses through efficient logistics</li>
+            </ul>
+          </div>
+          <div class="system-cons">
+            <strong>Deficiencies</strong>
+            <ul>
+              <li>B2B only — individual consumers cannot buy directly</li>
+              <li>Twiga acts as an intermediary, not a direct marketplace</li>
+              <li>Limited to specific produce categories</li>
+              <li>No farm visit feature</li>
+            </ul>
+          </div>
+        </div>
+        <div class="system-card">
+          <h4>WhatsApp Groups</h4>
+          <p class="system-type">Informal Communication Channel</p>
+          <div class="system-pros">
+            <strong>Advantages</strong>
+            <ul>
+              <li>Widely used and familiar to farmers</li>
+              <li>Free and accessible on basic smartphones</li>
+              <li>Enables direct communication</li>
+            </ul>
+          </div>
+          <div class="system-cons">
+            <strong>Deficiencies</strong>
+            <ul>
+              <li>No structured listings or search functionality</li>
+              <li>No payment integration</li>
+              <li>No order tracking or dispute resolution</li>
+              <li>Limited reach beyond existing contacts</li>
+            </ul>
+          </div>
+        </div>
+        <div class="system-card">
+          <h4>Wakulima Market (Physical)</h4>
+          <p class="system-type">Traditional Wholesale Market – Nairobi</p>
+          <div class="system-pros">
+            <strong>Advantages</strong>
+            <ul>
+              <li>Established trading hub with high volume</li>
+              <li>Buyers can physically inspect produce</li>
+              <li>Immediate transactions</li>
+            </ul>
+          </div>
+          <div class="system-cons">
+            <strong>Deficiencies</strong>
+            <ul>
+              <li>Farmers must transport produce to Nairobi at their own cost</li>
+              <li>Dominated by brokers who control pricing</li>
+              <li>No digital record-keeping or price transparency</li>
+              <li>Inaccessible to farmers in remote areas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="gap-summary">
+        <h3>The Gap ShambaHub Fills</h3>
+        <p>
+          No existing platform combines: (1) a direct farmer-to-buyer marketplace, (2) livestock and crop listings,
+          (3) farm visit scheduling, (4) M-Pesa payment integration, and (5) a recommendation and feedback system —
+          all in one accessible, agriculture-specific platform for Kenya and East Africa.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Usability Criteria -->
+  <section class="section" id="usability">
+    <div class="container">
+      <div class="section-header">
+        <h2>6. Usability Criteria</h2>
+        <p class="section-subtitle">Principles for evaluating ShambaHub's design</p>
+      </div>
+      <div class="criteria-grid">
+        <div class="criteria-card">
+          <span class="criteria-num">UC1</span>
+          <h4>Learnability</h4>
+          <p>A first-time farmer with basic smartphone skills should be able to create a listing within 5 minutes without external help.</p>
+        </div>
+        <div class="criteria-card">
+          <span class="criteria-num">UC2</span>
+          <h4>Efficiency</h4>
+          <p>A returning buyer should be able to find a product, place an order, and pay in under 3 minutes.</p>
+        </div>
+        <div class="criteria-card">
+          <span class="criteria-num">UC3</span>
+          <h4>Error Prevention</h4>
+          <p>The system should prevent common errors (e.g., ordering more than available stock) and provide clear, actionable error messages in both English and Swahili.</p>
+        </div>
+        <div class="criteria-card">
+          <span class="criteria-num">UC4</span>
+          <h4>Accessibility</h4>
+          <p>The platform must be usable on low-end Android devices with 2G/3G connectivity. Pages should load in under 5 seconds on a 3G connection.</p>
+        </div>
+        <div class="criteria-card">
+          <span class="criteria-num">UC5</span>
+          <h4>Trust & Transparency</h4>
+          <p>Buyers must be able to view verified farmer profiles, farm photos, and authentic reviews before placing an order.</p>
+        </div>
+        <div class="criteria-card">
+          <span class="criteria-num">UC6</span>
+          <h4>Satisfaction</h4>
+          <p>At least 80% of test users should rate the platform as "easy to use" or "very easy to use" in post-task surveys.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. References -->
+  <section class="section section-alt" id="references">
+    <div class="container">
+      <div class="section-header">
+        <h2>7. References</h2>
+      </div>
+      <ol class="references-list">
+        <li>Nation Africa (2024). <em>How tech is ending exploitation, waste.</em> <a href="https://nation.africa/kenya/blogs-opinion/blogs/how-tech-is-ending-exploitation-waste-4984604" target="_blank">nation.africa</a></li>
+        <li>GAFSP Fund (2019). <em>Technology Connects Kenyan Smallholders with Market Access.</em> <a href="https://www.gafspfund.org/projects/technology-connects-kenyan-smallholders-market-access" target="_blank">gafspfund.org</a></li>
+        <li>How We Made It In Africa (2024). <em>How Twiga Foods reduces the price of food in Nairobi using technology.</em> <a href="https://www.howwemadeitinafrica.com/how-twiga-foods-reduces-the-price-of-food-in-nairobi-using-technology/68379/" target="_blank">howwemadeitinafrica.com</a></li>
+        <li>InspiraFarms (2020). <em>Spotlight – Briefing on African Markets.</em> <a href="https://www.inspirafarms.com/spotlight-1-briefing-on-african-markets/" target="_blank">inspirafarms.com</a></li>
+        <li>IntaSend (n.d.). <em>7 Challenges Facing E-commerce in Kenya.</em> <a href="https://intasend.com/online-businesses/challenges-facing-e-commerce-in-kenya" target="_blank">intasend.com</a></li>
+        <li>The Guardian (2016). <em>The rise of internet veg box schemes in sub-Saharan Africa.</em> <a href="https://www.theguardian.com/sustainable-business/2016/feb/11/internet-veg-box-schemes-africa-kenya-rwanda-gambia-farming" target="_blank">theguardian.com</a></li>
+        <li>ONE.org (2023). <em>A farm-to-fork online delivery service means more profit for Kenya's farmers.</em> <a href="https://www.one.org/stories/kenya-farmers-online-less-waste-more-profit/" target="_blank">one.org</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>🌿 <strong>ShambaHub</strong> — Group 2 | BIT 2305 Human Computer Interface | 2026</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

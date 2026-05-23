@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Alternatives | ShambaHub</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">ShambaHub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="part2.html">Research</a></li>
+        <li><a href="part3.html" class="active">Design</a></li>
+        <li><a href="prototype.html">Prototype</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      
+      <h1>Design Alternatives</h1>
+      <p>Three interface design alternatives for ShambaHub, with rationale, scenarios, and assessment</p>
+    </div>
+  </div>
+
+  <!-- Design Space Intro -->
+  <section class="section">
+    <div class="container">
+      <div class="content-block">
+        <h2>Design Space Exploration</h2>
+        <p>
+          Based on the user analysis and task analysis from Part 2, we explored three distinct design directions for
+          ShambaHub. Each alternative addresses the same core problem — connecting farmers and buyers — but takes a
+          different approach to information architecture, navigation, and visual hierarchy. The three designs were
+          evaluated through informal walkthroughs with potential users (fellow students representing farmer and buyer
+          personas).
+        </p>
+        <p>
+          The designs were created as high-fidelity wireframe mockups and are represented below as interactive
+          screen-level descriptions with annotated storyboards.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Alternative 1 -->
+  <section class="section section-alt" id="design1">
+    <div class="container">
+      <div class="design-header">
+        <span class="design-badge">Design A</span>
+        <h2>The Marketplace Feed</h2>
+        <p class="design-tagline">A social-media-inspired scrollable product feed</p>
+      </div>
+
+      <div class="design-grid">
+        <div class="design-info">
+          <h3>Rationale</h3>
+          <p>
+            This design draws inspiration from familiar social media and e-commerce apps (Instagram, Jumia) that Kenyan
+            urban users already know. The homepage presents a scrollable card-based feed of product listings, each
+            showing a photo, price, farmer name, and location. The familiarity of this pattern reduces the learning
+            curve for buyers.
+          </p>
+
+          <h3>Key Features</h3>
+          <ul class="feature-list">
+            <li>Scrollable product feed on homepage</li>
+            <li>Card-based listings with large product photos</li>
+            <li>Bottom navigation bar (mobile-first)</li>
+            <li>Quick-add to cart from feed</li>
+            <li>Stories-style "Farm of the Day" feature</li>
+            <li>Search bar always visible at top</li>
+          </ul>
+
+          <h3>Strengths</h3>
+          <ul class="strength-list">
+            <li>Highly familiar to smartphone users</li>
+            <li>Visually engaging — encourages browsing</li>
+            <li>Fast path from discovery to purchase</li>
+          </ul>
+
+          <h3>Weaknesses</h3>
+          <ul class="weakness-list">
+            <li>Less suitable for farmers listing produce (complex form flow)</li>
+            <li>Feed can feel overwhelming with many listings</li>
+            <li>Not optimized for low-bandwidth connections (image-heavy)</li>
+          </ul>
+        </div>
+
+        <div class="design-mockup">
+          <div class="mockup-phone">
+            <div class="mockup-screen">
+              <div class="mock-navbar">
+                <span>🌿 ShambaHub</span>
+                <span>🔔</span>
+              </div>
+              <div class="mock-search">🔍 Search produce, livestock...</div>
+              <div class="mock-stories">
+                <div class="mock-story">🌾<br/><small>Mary's Farm</small></div>
+                <div class="mock-story">🥕<br/><small>Kiambu Vegs</small></div>
+                <div class="mock-story">🐄<br/><small>Rift Cattle</small></div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-card-img">🍅</div>
+                <div class="mock-card-info">
+                  <strong>Fresh Tomatoes</strong>
+                  <p>Ksh 80/kg · Nakuru</p>
+                  <p class="mock-farmer">🧑‍🌾 Mary Wanjiku · ⭐ 4.8</p>
+                  <button class="mock-btn">Add to Cart</button>
+                </div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-card-img">🌽</div>
+                <div class="mock-card-info">
+                  <strong>Dry Maize (90kg bag)</strong>
+                  <p>Ksh 3,200 · Eldoret</p>
+                  <p class="mock-farmer">🧑‍🌾 John Kipchoge · ⭐ 4.6</p>
+                  <button class="mock-btn">Add to Cart</button>
+                </div>
+              </div>
+              <div class="mock-bottom-nav">
+                <span>🏠</span><span>🔍</span><span>🛒</span><span>👤</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scenario -->
+      <div class="scenario-box">
+        <h3>📖 Scenario: Amina Orders Tomatoes</h3>
+        <p>
+          Amina opens ShambaHub on her phone during her lunch break. She scrolls the feed and sees a listing for fresh
+          tomatoes from Mary's farm in Nakuru. She taps the card, reads the description and reviews, and taps "Add to
+          Cart." She selects 5kg, chooses delivery to Westlands, and pays via M-Pesa. She receives a confirmation SMS
+          and can track her order in the app.
+        </p>
+      </div>
+
+      <!-- User Feedback -->
+      <div class="feedback-box">
+        <h3>User Assessment</h3>
+        <p>
+          Informal testing with 3 potential users (2 buyers, 1 farmer) showed that buyers found the feed intuitive and
+          engaging. However, the farmer tester found the listing creation process buried under the buyer-centric
+          interface. One buyer noted the image-heavy design might be slow on their data plan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Alternative 2 -->
+  <section class="section" id="design2">
+    <div class="container">
+      <div class="design-header">
+        <span class="design-badge design-badge-b">Design B</span>
+        <h2>The Dual Dashboard</h2>
+        <p class="design-tagline">Separate, role-specific dashboards for farmers and buyers</p>
+      </div>
+
+      <div class="design-grid design-grid-reverse">
+        <div class="design-mockup">
+          <div class="mockup-desktop">
+            <div class="mockup-desktop-screen">
+              <div class="mock-desktop-header">
+                <span>🌿 ShambaHub</span>
+                <div class="mock-desktop-nav">
+                  <span>My Listings</span>
+                  <span>Orders</span>
+                  <span>Analytics</span>
+                  <span>Profile</span>
+                </div>
+              </div>
+              <div class="mock-desktop-body">
+                <div class="mock-sidebar">
+                  <div class="mock-sidebar-item active-item">📦 My Listings</div>
+                  <div class="mock-sidebar-item">📬 Orders (3)</div>
+                  <div class="mock-sidebar-item">📅 Farm Visits</div>
+                  <div class="mock-sidebar-item">📊 Analytics</div>
+                  <div class="mock-sidebar-item">💬 Messages</div>
+                </div>
+                <div class="mock-main-content">
+                  <h4>My Listings</h4>
+                  <div class="mock-listing-row">
+                    <span>🍅 Tomatoes</span>
+                    <span>80kg available</span>
+                    <span class="mock-badge-green">Active</span>
+                  </div>
+                  <div class="mock-listing-row">
+                    <span>🌽 Maize</span>
+                    <span>200kg available</span>
+                    <span class="mock-badge-green">Active</span>
+                  </div>
+                  <div class="mock-listing-row">
+                    <span>🐄 Dairy Cow</span>
+                    <span>2 available</span>
+                    <span class="mock-badge-yellow">Pending</span>
+                  </div>
+                  <button class="mock-btn-desktop">+ Add New Listing</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="design-info">
+          <h3>Rationale</h3>
+          <p>
+            This design recognizes that farmers and buyers have fundamentally different workflows and mental models.
+            Rather than a single unified interface, Design B presents a role-selection screen at login, then routes
+            users to a tailored dashboard. The farmer dashboard is management-focused (listings, orders, analytics);
+            the buyer dashboard is discovery-focused (search, browse, cart, visits).
+          </p>
+
+          <h3>Key Features</h3>
+          <ul class="feature-list">
+            <li>Role selection at onboarding (Farmer / Buyer)</li>
+            <li>Farmer dashboard: listing management, order inbox, farm visit calendar, earnings analytics</li>
+            <li>Buyer dashboard: product search, saved farms, order history, visit scheduler</li>
+            <li>Sidebar navigation on desktop; tab bar on mobile</li>
+            <li>Shared messaging system between roles</li>
+          </ul>
+
+          <h3>Strengths</h3>
+          <ul class="strength-list">
+            <li>Each user sees only what is relevant to them — reduces cognitive load</li>
+            <li>Farmer workflow is first-class, not an afterthought</li>
+            <li>Analytics dashboard helps farmers understand pricing trends</li>
+          </ul>
+
+          <h3>Weaknesses</h3>
+          <ul class="weakness-list">
+            <li>Users who are both farmers and buyers must switch roles</li>
+            <li>More complex to build and maintain two separate UIs</li>
+            <li>Role selection at onboarding may confuse new users</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Scenario -->
+      <div class="scenario-box">
+        <h3>📖 Scenario: Mary Lists Her Tomatoes</h3>
+        <p>
+          Mary logs into ShambaHub as a Farmer. Her dashboard shows her active listings and 3 pending orders. She taps
+          "+ Add New Listing," fills in the product name (Tomatoes), quantity (80kg), price (Ksh 80/kg), and uploads
+          two photos from her phone. She sets her availability for farm visits on weekends. The listing goes live and
+          she receives a notification when the first buyer places an order.
+        </p>
+      </div>
+
+      <!-- User Feedback -->
+      <div class="feedback-box">
+        <h3>User Assessment</h3>
+        <p>
+          The farmer tester strongly preferred this design, saying "I can see everything I need in one place." Buyer
+          testers appreciated the clean, focused interface. One concern raised was the role-switching flow for users
+          who both farm and buy. The analytics feature was highlighted as a standout — farmers said knowing market
+          prices would help them set competitive prices.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Alternative 3 -->
+  <section class="section section-alt" id="design3">
+    <div class="container">
+      <div class="design-header">
+        <span class="design-badge design-badge-c">Design C</span>
+        <h2>The Farm Directory</h2>
+        <p class="design-tagline">Browse farms first, then their products — building trust through transparency</p>
+      </div>
+
+      <div class="design-grid">
+        <div class="design-info">
+          <h3>Rationale</h3>
+          <p>
+            Research from Part 2 showed that trust is the primary barrier to adoption for both farmers and buyers.
+            Design C flips the conventional e-commerce model: instead of browsing products, users first browse
+            <em>farms</em>. Each farm has a rich profile page with photos, location map, farmer bio, certifications,
+            and all available produce. This builds a relationship between buyer and farmer before any transaction occurs.
+          </p>
+
+          <h3>Key Features</h3>
+          <ul class="feature-list">
+            <li>Homepage shows a map + list of nearby farms</li>
+            <li>Rich farm profile pages (photos, bio, location, reviews)</li>
+            <li>Products are listed within the farm profile</li>
+            <li>Prominent "Book a Farm Visit" button on every farm page</li>
+            <li>Verified farmer badges (ID-verified, organic-certified)</li>
+            <li>Buyer can "Follow" a farm for updates</li>
+          </ul>
+
+          <h3>Strengths</h3>
+          <ul class="strength-list">
+            <li>Builds trust — buyers know exactly who they're buying from</li>
+            <li>Farm visit feature is central, not hidden</li>
+            <li>Differentiates ShambaHub from generic marketplaces</li>
+            <li>Supports the "visit the farm" use case naturally</li>
+          </ul>
+
+          <h3>Weaknesses</h3>
+          <ul class="weakness-list">
+            <li>Harder to compare prices across farms for a single product</li>
+            <li>Requires farms to have rich profiles — onboarding effort is higher</li>
+            <li>Less efficient for buyers who just want to quickly order a commodity</li>
+          </ul>
+        </div>
+
+        <div class="design-mockup">
+          <div class="mockup-phone">
+            <div class="mockup-screen">
+              <div class="mock-navbar">
+                <span>🌿 ShambaHub</span>
+                <span>📍 Nairobi</span>
+              </div>
+              <div class="mock-map-placeholder">
+                🗺️ Map View<br/>
+                <small>Farms near you</small>
+                <div class="mock-map-pins">
+                  <span class="map-pin">📍</span>
+                  <span class="map-pin" style="left:40%;top:30%">📍</span>
+                  <span class="map-pin" style="left:60%;top:60%">📍</span>
+                </div>
+              </div>
+              <div class="mock-farm-card">
+                <div class="mock-farm-img">🌾</div>
+                <div class="mock-farm-info">
+                  <strong>Wanjiku's Organic Farm</strong>
+                  <p>📍 Nakuru · 45km away</p>
+                  <p>🍅 Tomatoes · 🌽 Maize · 🥬 Kale</p>
+                  <p>⭐ 4.9 (32 reviews) · ✅ Verified</p>
+                  <div class="mock-farm-btns">
+                    <button class="mock-btn">View Farm</button>
+                    <button class="mock-btn mock-btn-outline">📅 Visit</button>
+                  </div>
+                </div>
+              </div>
+              <div class="mock-bottom-nav">
+                <span>🗺️</span><span>🔍</span><span>❤️</span><span>👤</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scenario -->
+      <div class="scenario-box">
+        <h3>📖 Scenario: James Finds a Reliable Supplier</h3>
+        <p>
+          James, the restaurant procurement manager, opens ShambaHub and sees a map of farms near Nairobi. He filters
+          for "Verified" farms selling tomatoes. He taps on Wanjiku's Organic Farm, reads her bio, views farm photos,
+          and checks her 32 reviews. Satisfied, he taps "Book a Farm Visit" for Saturday morning. After the visit, he
+          places a recurring weekly order for 50kg of tomatoes directly through the app.
+        </p>
+      </div>
+
+      <!-- User Feedback -->
+      <div class="feedback-box">
+        <h3>User Assessment</h3>
+        <p>
+          Wholesale buyer testers responded most positively to this design, particularly the verified badges and farm
+          photos. Individual buyer Amina said "I'd actually trust this more than a supermarket." The farmer tester
+          liked the profile page concept but was concerned about the effort required to set up a rich profile. The map
+          feature was universally praised.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design Comparison & Rationale -->
+  <section class="section" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <h2>Design Comparison & Rationale</h2>
+        <p class="section-subtitle">Why we explored these three directions</p>
+      </div>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Criterion</th>
+              <th>Design A: Feed</th>
+              <th>Design B: Dual Dashboard</th>
+              <th>Design C: Farm Directory</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Buyer learnability</td>
+              <td class="good">High</td>
+              <td class="medium">Medium</td>
+              <td class="medium">Medium</td>
+            </tr>
+            <tr>
+              <td>Farmer usability</td>
+              <td class="poor">Low</td>
+              <td class="good">High</td>
+              <td class="medium">Medium</td>
+            </tr>
+            <tr>
+              <td>Trust building</td>
+              <td class="poor">Low</td>
+              <td class="medium">Medium</td>
+              <td class="good">High</td>
+            </tr>
+            <tr>
+              <td>Farm visit support</td>
+              <td class="poor">Weak</td>
+              <td class="medium">Moderate</td>
+              <td class="good">Strong</td>
+            </tr>
+            <tr>
+              <td>Low-bandwidth performance</td>
+              <td class="poor">Poor</td>
+              <td class="good">Good</td>
+              <td class="medium">Medium</td>
+            </tr>
+            <tr>
+              <td>Price comparison ease</td>
+              <td class="good">High</td>
+              <td class="good">High</td>
+              <td class="poor">Low</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="content-block" style="margin-top:2rem;">
+        <h3>Updated Requirements & Usability Criteria</h3>
+        <p>Based on the design exploration and user feedback, we updated our requirements:</p>
+        <ul>
+          <li><strong>Added:</strong> The final design must support both product-first (Design A) and farm-first (Design C) browsing modes.</li>
+          <li><strong>Added:</strong> Farmer and buyer dashboards must be distinct but accessible from a single account (addressing Design B's role-switching issue).</li>
+          <li><strong>Revised UC4:</strong> Pages must load in under 5 seconds on 3G; images must be lazy-loaded and compressed.</li>
+          <li><strong>Added UC7:</strong> The farm visit booking flow must be completable in under 4 taps/clicks.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>🌿 <strong>ShambaHub</strong> — Group 2 | BIT 2305 Human Computer Interface | 2026</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
