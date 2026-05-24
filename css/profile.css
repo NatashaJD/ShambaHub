@@ -1,0 +1,211 @@
+/* ShambaHub Profile Styles */
+
+
+/* ── Profile Hero ─────────────────────────────────────────── */
+.profile-hero {
+  background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 50%, #40916c 100%);
+  color: #ffffff;
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.profile-hero-special {
+  background: linear-gradient(135deg, #1e3a5f 0%, #1d4ed8 50%, #3b82f6 100%);
+}
+
+.profile-avatar-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.profile-avatar-lg {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  border: 3px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar-special {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.profile-hero h1 {
+  color: #ffffff;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  margin-bottom: 0.4rem;
+}
+
+.profile-reg {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.03em;
+}
+
+.profile-course {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.profile-interest-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  margin-top: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+/* ── Profile Body ─────────────────────────────────────────── */
+.profile-body {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-top: 0;
+  padding-bottom: 2rem;
+}
+
+/* ── Profile Cards ────────────────────────────────────────── */
+.profile-card {
+  background: #ffffff;
+  border: 1px solid #d1fae5;
+  border-radius: 14px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 1px 4px rgba(45, 106, 79, 0.06);
+}
+
+.profile-card-featured {
+  border-color: #52b788;
+  border-left: 4px solid #2d6a4f;
+}
+
+.profile-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2d6a4f;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e8f5e9;
+}
+
+.profile-card p {
+  color: #374151;
+  font-size: 0.97rem;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* ── Detail Grid ──────────────────────────────────────────── */
+.profile-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 2rem;
+}
+
+.profile-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.detail-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+
+.detail-value {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #1a2e1a;
+}
+
+/* ── Contribution List ────────────────────────────────────── */
+.contribution-list {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.contribution-list li {
+  font-size: 0.92rem;
+  color: #374151;
+  margin-bottom: 0.45rem;
+  line-height: 1.55;
+}
+
+.contribution-list li::marker {
+  color: #52b788;
+}
+
+/* ── Interests Grid (Judy) ────────────────────────────────── */
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.interest-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #1a2e1a;
+}
+
+.interest-icon {
+  font-size: 1.1rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* ── Back Button ──────────────────────────────────────────── */
+.profile-back {
+  display: flex;
+  justify-content: flex-start;
+  padding-top: 0.5rem;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .profile-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interests-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-card {
+    padding: 1.25rem 1.25rem;
+  }
+
+  .profile-hero {
+    padding: 3rem 1.25rem 2.5rem;
+  }
+}
