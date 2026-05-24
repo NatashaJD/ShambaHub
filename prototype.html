@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prototype – ShambaHub</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/prototype.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">ShambaHub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="part2.html">Research</a></li>
+        <li><a href="part3.html">Design</a></li>
+        <li><a href="prototype.html" class="active">Prototype</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Prototype App Shell -->
+  <div class="proto-shell">
+    <!-- Prototype Sidebar / Screen List -->
+    <aside class="proto-sidebar">
+      <h3>Screens</h3>
+      <ul class="proto-screen-list">
+        <li><button class="proto-screen-btn active-screen" data-screen="home">🏠 Home / Feed</button></li>
+        <li><button class="proto-screen-btn" data-screen="farms">🗺️ Farm Directory</button></li>
+        <li><button class="proto-screen-btn" data-screen="farm-profile">🌾 Farm Profile</button></li>
+        <li><button class="proto-screen-btn" data-screen="product">🍅 Product Listing</button></li>
+        <li><button class="proto-screen-btn" data-screen="cart">🛒 Cart & Checkout</button></li>
+        <li><button class="proto-screen-btn" data-screen="visit">📅 Book Farm Visit</button></li>
+        <li><button class="proto-screen-btn" data-screen="farmer-dash">🧑‍🌾 Farmer Dashboard</button></li>
+        <li><button class="proto-screen-btn" data-screen="add-listing">➕ Add Listing</button></li>
+      </ul>
+    </aside>
+
+    <!-- Prototype Display -->
+    <main class="proto-main">
+      <div class="proto-device">
+        <div class="proto-device-frame">
+          <!-- HOME SCREEN -->
+          <div class="proto-screen" id="screen-home">
+            <div class="app-bar">
+              <span class="app-logo">🌿 ShambaHub</span>
+              <span class="app-icons">🔔 👤</span>
+            </div>
+            <div class="app-search">
+              <input type="text" placeholder="🔍 Search produce, livestock..." readonly />
+            </div>
+            <div class="app-categories">
+              <button class="cat-btn active-cat">All</button>
+              <button class="cat-btn">🌾 Crops</button>
+              <button class="cat-btn">🐄 Livestock</button>
+              <button class="cat-btn">🥛 Dairy</button>
+              <button class="cat-btn">🌿 Organic</button>
+            </div>
+            <div class="app-feed">
+              <div class="feed-card" onclick="showScreen('product')">
+                <div class="feed-card-img">🍅</div>
+                <div class="feed-card-body">
+                  <h4>Fresh Tomatoes</h4>
+                  <p class="feed-price">Ksh 80 / kg</p>
+                  <p class="feed-meta">📍 Nakuru · 🧑‍🌾 Mary Wanjiku · ⭐ 4.8</p>
+                  <button class="app-btn app-btn-sm">Add to Cart</button>
+                </div>
+              </div>
+              <div class="feed-card" onclick="showScreen('product')">
+                <div class="feed-card-img">🌽</div>
+                <div class="feed-card-body">
+                  <h4>Dry Maize (90kg bag)</h4>
+                  <p class="feed-price">Ksh 3,200 / bag</p>
+                  <p class="feed-meta">📍 Eldoret · 🧑‍🌾 John Kipchoge · ⭐ 4.6</p>
+                  <button class="app-btn app-btn-sm">Add to Cart</button>
+                </div>
+              </div>
+              <div class="feed-card" onclick="showScreen('product')">
+                <div class="feed-card-img">🥬</div>
+                <div class="feed-card-body">
+                  <h4>Organic Kale (sukuma wiki)</h4>
+                  <p class="feed-price">Ksh 30 / bunch</p>
+                  <p class="feed-meta">📍 Kiambu · 🧑‍🌾 Grace Muthoni · ⭐ 4.9</p>
+                  <button class="app-btn app-btn-sm">Add to Cart</button>
+                </div>
+              </div>
+              <div class="feed-card" onclick="showScreen('product')">
+                <div class="feed-card-img">🐄</div>
+                <div class="feed-card-body">
+                  <h4>Dairy Cow (Friesian)</h4>
+                  <p class="feed-price">Ksh 85,000</p>
+                  <p class="feed-meta">📍 Nanyuki · 🧑‍🌾 Peter Kamau · ⭐ 4.7</p>
+                  <button class="app-btn app-btn-sm">Enquire</button>
+                </div>
+              </div>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn active-bnav">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- FARM DIRECTORY SCREEN -->
+          <div class="proto-screen hidden" id="screen-farms">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('home')">← Back</button>
+              <span>Farm Directory</span>
+              <span></span>
+            </div>
+            <div class="app-map-placeholder">
+              🗺️ Interactive Map<br/>
+              <small>Farms near Nairobi</small>
+              <div class="map-farm-pins">
+                <span class="mfp" style="left:30%;top:40%">📍</span>
+                <span class="mfp" style="left:55%;top:25%">📍</span>
+                <span class="mfp" style="left:70%;top:55%">📍</span>
+                <span class="mfp" style="left:20%;top:65%">📍</span>
+              </div>
+            </div>
+            <div class="app-farm-list">
+              <div class="farm-list-card" onclick="showScreen('farm-profile')">
+                <div class="flc-icon">🌾</div>
+                <div class="flc-info">
+                  <strong>Wanjiku's Organic Farm</strong>
+                  <p>📍 Nakuru · 45km · ✅ Verified</p>
+                  <p>🍅 🌽 🥬 · ⭐ 4.9 (32 reviews)</p>
+                </div>
+                <span class="flc-arrow">›</span>
+              </div>
+              <div class="farm-list-card" onclick="showScreen('farm-profile')">
+                <div class="flc-icon">🌿</div>
+                <div class="flc-info">
+                  <strong>Kipchoge Grain Farm</strong>
+                  <p>📍 Eldoret · 280km · ✅ Verified</p>
+                  <p>🌽 🌾 · ⭐ 4.6 (18 reviews)</p>
+                </div>
+                <span class="flc-arrow">›</span>
+              </div>
+              <div class="farm-list-card" onclick="showScreen('farm-profile')">
+                <div class="flc-icon">🐄</div>
+                <div class="flc-info">
+                  <strong>Nanyuki Livestock Ranch</strong>
+                  <p>📍 Nanyuki · 190km · ✅ Verified</p>
+                  <p>🐄 🐐 🐑 · ⭐ 4.7 (24 reviews)</p>
+                </div>
+                <span class="flc-arrow">›</span>
+              </div>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn active-bnav">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- FARM PROFILE SCREEN -->
+          <div class="proto-screen hidden" id="screen-farm-profile">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('farms')">← Back</button>
+              <span>Farm Profile</span>
+              <span></span>
+            </div>
+            <div class="farm-profile-hero">
+              <div class="fph-img">🌾🌿🍅</div>
+              <div class="fph-overlay">
+                <h3>Wanjiku's Organic Farm</h3>
+                <p>📍 Nakuru, Rift Valley · ✅ Verified · ⭐ 4.9</p>
+              </div>
+            </div>
+            <div class="farm-profile-body">
+              <p class="farm-bio">
+                "We grow organic tomatoes, maize, and kale on 3 acres in Nakuru. No pesticides. 
+                Farm visits welcome every Saturday."
+              </p>
+              <div class="farm-produce-tags">
+                <span class="produce-tag">🍅 Tomatoes</span>
+                <span class="produce-tag">🌽 Maize</span>
+                <span class="produce-tag">🥬 Kale</span>
+              </div>
+              <div class="farm-actions">
+                <button class="app-btn" onclick="showScreen('product')">View Products</button>
+                <button class="app-btn app-btn-outline" onclick="showScreen('visit')">📅 Book Visit</button>
+              </div>
+              <div class="farm-reviews">
+                <h4>Reviews</h4>
+                <div class="review-item">
+                  <strong>James O.</strong> ⭐⭐⭐⭐⭐
+                  <p>"Excellent quality tomatoes. Will order again."</p>
+                </div>
+                <div class="review-item">
+                  <strong>Amina K.</strong> ⭐⭐⭐⭐⭐
+                  <p>"Visited the farm — very clean and well-managed."</p>
+                </div>
+              </div>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- PRODUCT LISTING SCREEN -->
+          <div class="proto-screen hidden" id="screen-product">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('home')">← Back</button>
+              <span>Product</span>
+              <span></span>
+            </div>
+            <div class="product-hero">🍅</div>
+            <div class="product-body">
+              <h3>Fresh Tomatoes</h3>
+              <p class="product-price">Ksh 80 / kg</p>
+              <p class="product-meta">📍 Nakuru · 🧑‍🌾 Mary Wanjiku · ✅ Verified · ⭐ 4.8 (21 reviews)</p>
+              <p class="product-desc">Freshly harvested tomatoes, grown without pesticides. Available in quantities from 1kg to 200kg. Delivery available to Nairobi, Nakuru, and Eldoret.</p>
+              <div class="product-qty">
+                <label>Quantity (kg):</label>
+                <div class="qty-control">
+                  <button class="qty-btn" id="qtyMinus">−</button>
+                  <span id="qtyVal">5</span>
+                  <button class="qty-btn" id="qtyPlus">+</button>
+                </div>
+              </div>
+              <div class="product-total">
+                Total: <strong id="totalPrice">Ksh 400</strong>
+              </div>
+              <div class="product-actions">
+                <button class="app-btn" onclick="showScreen('cart')">🛒 Add to Cart</button>
+                <button class="app-btn app-btn-outline" onclick="showScreen('visit')">📅 Visit Farm</button>
+              </div>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- CART & CHECKOUT SCREEN -->
+          <div class="proto-screen hidden" id="screen-cart">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('home')">← Back</button>
+              <span>Cart & Checkout</span>
+              <span></span>
+            </div>
+            <div class="cart-body">
+              <h4>Your Cart</h4>
+              <div class="cart-item">
+                <span>🍅 Fresh Tomatoes × 5kg</span>
+                <span>Ksh 400</span>
+              </div>
+              <div class="cart-item">
+                <span>🥬 Organic Kale × 3 bunches</span>
+                <span>Ksh 90</span>
+              </div>
+              <div class="cart-divider"></div>
+              <div class="cart-total">
+                <span>Total</span>
+                <strong>Ksh 490</strong>
+              </div>
+              <h4 style="margin-top:1rem;">Delivery</h4>
+              <div class="delivery-options">
+                <label class="delivery-opt">
+                  <input type="radio" name="delivery" checked /> 🚚 Delivery to my address (Ksh 200)
+                </label>
+                <label class="delivery-opt">
+                  <input type="radio" name="delivery" /> 🏡 Farm Pickup (Free)
+                </label>
+              </div>
+              <h4 style="margin-top:1rem;">Payment</h4>
+              <div class="payment-options">
+                <button class="payment-btn active-payment">📱 M-Pesa</button>
+                <button class="payment-btn">💳 Card</button>
+              </div>
+              <div class="mpesa-input">
+                <label>M-Pesa Number</label>
+                <input type="tel" placeholder="07XX XXX XXX" />
+              </div>
+              <button class="app-btn app-btn-full" onclick="showOrderConfirm()">✅ Place Order</button>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn active-bnav">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- BOOK FARM VISIT SCREEN -->
+          <div class="proto-screen hidden" id="screen-visit">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('farm-profile')">← Back</button>
+              <span>Book Farm Visit</span>
+              <span></span>
+            </div>
+            <div class="visit-body">
+              <div class="visit-farm-info">
+                <span>🌾</span>
+                <div>
+                  <strong>Wanjiku's Organic Farm</strong>
+                  <p>📍 Nakuru · 45km from Nairobi</p>
+                </div>
+              </div>
+              <h4>Select a Date</h4>
+              <div class="visit-calendar">
+                <div class="cal-header">
+                  <button>‹</button>
+                  <span>May 2026</span>
+                  <button>›</button>
+                </div>
+                <div class="cal-grid">
+                  <span class="cal-day-label">Su</span><span class="cal-day-label">Mo</span>
+                  <span class="cal-day-label">Tu</span><span class="cal-day-label">We</span>
+                  <span class="cal-day-label">Th</span><span class="cal-day-label">Fr</span>
+                  <span class="cal-day-label">Sa</span>
+                  <span class="cal-day empty"></span><span class="cal-day empty"></span>
+                  <span class="cal-day empty"></span><span class="cal-day empty"></span>
+                  <span class="cal-day">1</span><span class="cal-day">2</span>
+                  <span class="cal-day available">3</span>
+                  <span class="cal-day">4</span><span class="cal-day">5</span>
+                  <span class="cal-day">6</span><span class="cal-day">7</span>
+                  <span class="cal-day">8</span><span class="cal-day">9</span>
+                  <span class="cal-day available selected-day">10</span>
+                  <span class="cal-day">11</span><span class="cal-day">12</span>
+                  <span class="cal-day">13</span><span class="cal-day">14</span>
+                  <span class="cal-day">15</span><span class="cal-day">16</span>
+                  <span class="cal-day available">17</span>
+                </div>
+              </div>
+              <h4>Select Time</h4>
+              <div class="time-slots">
+                <button class="time-slot active-slot">9:00 AM</button>
+                <button class="time-slot">11:00 AM</button>
+                <button class="time-slot">2:00 PM</button>
+              </div>
+              <h4>Purpose of Visit</h4>
+              <select class="visit-purpose">
+                <option>Inspect produce before buying</option>
+                <option>Negotiate bulk order</option>
+                <option>General farm tour</option>
+              </select>
+              <button class="app-btn app-btn-full" onclick="showVisitConfirm()">📅 Confirm Booking</button>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('home')" class="bnav-btn">🏠<br/><small>Home</small></button>
+              <button onclick="showScreen('farms')" class="bnav-btn">🗺️<br/><small>Farms</small></button>
+              <button onclick="showScreen('cart')" class="bnav-btn">🛒<br/><small>Cart</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- FARMER DASHBOARD SCREEN -->
+          <div class="proto-screen hidden" id="screen-farmer-dash">
+            <div class="app-bar">
+              <span>🌿 ShambaHub</span>
+              <span>🧑‍🌾 Farmer</span>
+            </div>
+            <div class="farmer-dash-body">
+              <div class="farmer-greeting">
+                <strong>Good morning, Mary 👋</strong>
+                <p>You have 3 new orders today</p>
+              </div>
+              <div class="farmer-stats">
+                <div class="fstat">
+                  <span class="fstat-num">3</span>
+                  <span class="fstat-label">New Orders</span>
+                </div>
+                <div class="fstat">
+                  <span class="fstat-num">5</span>
+                  <span class="fstat-label">Active Listings</span>
+                </div>
+                <div class="fstat">
+                  <span class="fstat-num">2</span>
+                  <span class="fstat-label">Farm Visits</span>
+                </div>
+              </div>
+              <div class="farmer-menu">
+                <button class="farmer-menu-item" onclick="showScreen('add-listing')">
+                  ➕ Add New Listing
+                </button>
+                <button class="farmer-menu-item">
+                  📦 Manage Listings (5)
+                </button>
+                <button class="farmer-menu-item">
+                  📬 Orders (3 new)
+                </button>
+                <button class="farmer-menu-item">
+                  📅 Farm Visits (2 upcoming)
+                </button>
+                <button class="farmer-menu-item">
+                  📊 Earnings & Analytics
+                </button>
+                <button class="farmer-menu-item">
+                  💬 Messages
+                </button>
+              </div>
+            </div>
+            <div class="app-bottom-nav">
+              <button onclick="showScreen('farmer-dash')" class="bnav-btn active-bnav">🏠<br/><small>Home</small></button>
+              <button class="bnav-btn">📦<br/><small>Listings</small></button>
+              <button class="bnav-btn">📬<br/><small>Orders</small></button>
+              <button class="bnav-btn">👤<br/><small>Profile</small></button>
+            </div>
+          </div>
+
+          <!-- ADD LISTING SCREEN -->
+          <div class="proto-screen hidden" id="screen-add-listing">
+            <div class="app-bar">
+              <button class="back-btn" onclick="showScreen('farmer-dash')">← Back</button>
+              <span>Add Listing</span>
+              <span></span>
+            </div>
+            <div class="add-listing-body">
+              <div class="form-group">
+                <label>Product Name</label>
+                <input type="text" placeholder="e.g. Fresh Tomatoes" />
+              </div>
+              <div class="form-group">
+                <label>Category</label>
+                <select>
+                  <option>🌾 Crops</option>
+                  <option>🐄 Livestock</option>
+                  <option>🥛 Dairy</option>
+                  <option>🌿 Organic</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Price (Ksh)</label>
+                <input type="number" placeholder="e.g. 80" />
+              </div>
+              <div class="form-group">
+                <label>Unit</label>
+                <select>
+                  <option>per kg</option>
+                  <option>per bag (90kg)</option>
+                  <option>per bunch</option>
+                  <option>per head (livestock)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Quantity Available</label>
+                <input type="number" placeholder="e.g. 200" />
+              </div>
+              <div class="form-group">
+                <label>Description</label>
+                <textarea placeholder="Describe your produce, farming method, etc."></textarea>
+              </div>
+              <div class="form-group">
+                <label>Photos</label>
+                <div class="photo-upload">📷 Tap to add photos</div>
+              </div>
+              <button class="app-btn app-btn-full">✅ Publish Listing</button>
+            </div>
+          </div>
+
+          <!-- ORDER CONFIRMATION OVERLAY -->
+          <div class="confirm-overlay hidden" id="orderConfirm">
+            <div class="confirm-box">
+              <div class="confirm-icon">✅</div>
+              <h3>Order Placed!</h3>
+              <p>Your order has been sent to Mary Wanjiku. You will receive an M-Pesa prompt shortly.</p>
+              <p><strong>Order #SH-2026-0042</strong></p>
+              <button class="app-btn" onclick="hideConfirm('orderConfirm'); showScreen('home')">Back to Home</button>
+            </div>
+          </div>
+
+          <!-- VISIT CONFIRMATION OVERLAY -->
+          <div class="confirm-overlay hidden" id="visitConfirm">
+            <div class="confirm-box">
+              <div class="confirm-icon">📅</div>
+              <h3>Visit Booked!</h3>
+              <p>Your farm visit to Wanjiku's Organic Farm is confirmed for <strong>Saturday, May 10 at 9:00 AM</strong>.</p>
+              <p>You will receive directions via SMS.</p>
+              <button class="app-btn" onclick="hideConfirm('visitConfirm'); showScreen('farm-profile')">Back to Farm</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Prototype Instructions -->
+      <div class="proto-instructions">
+        <h3>How to use this prototype</h3>
+        <ul>
+          <li>Click any screen in the left panel to navigate directly to it</li>
+          <li>Tap/click interactive elements (cards, buttons) to navigate between screens</li>
+          <li>The prototype simulates the buyer journey and farmer dashboard</li>
+          <li>Try: Home → tap a product card → Add to Cart → Place Order</li>
+          <li>Try: Farms → tap a farm → Book Visit → Confirm</li>
+          <li>Try: Farmer Dashboard → Add New Listing</li>
+        </ul>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>🌿 <strong>ShambaHub</strong> — Group 2 | BIT 2305 Human Computer Interface | 2026</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/prototype.js"></script>
+</body>
+</html>
